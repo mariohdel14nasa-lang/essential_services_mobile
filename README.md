@@ -42,9 +42,8 @@ While the desktop version is in development or you have an iDevice, you can acce
 
 # Other versions
 - Web (https://github.com/mariohdel14nasa-lang/essentialservicesweb)
-- Desktop (not yet)
+- Desktop (https://github.com/mariohdel14nasa-lang/essential_services_desktop)
 - Wearables with Android (maybe but idk)
-- Wearables with custom firmware (same as last)
 - TVs with Android TV (soon)
 - TVs with Tizen (probably)
 - Appliances with android (Just download the APK)
